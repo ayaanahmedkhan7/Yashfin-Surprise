@@ -1,48 +1,930 @@
+
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#fbf6f1"><title>A Little Something for Shu ♡</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#fbf6f1">
+<title>A Little Something for Shu ♡</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=DM+Sans:wght@300;400;500&family=Italianno&display=swap" rel="stylesheet">
+
 <style>
-:root{--bg:#fbf6f1;--paper:#fffaf6;--pink:#efd9d2;--rose:#b9787b;--ink:#594542;--muted:#927b75;--line:#e8d7d0}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:"DM Sans",sans-serif;font-weight:300;overflow-x:hidden}
-.top,footer{height:54px;padding:0 5vw;display:flex;justify-content:space-between;align-items:center;color:#9d817d;font-size:9px;letter-spacing:2px}.top i,footer i{color:var(--rose);font-style:normal}
-.music{position:fixed;right:18px;top:65px;z-index:5;border:1px solid var(--line);border-radius:25px;padding:10px 13px;background:#fffaf0e8;color:#91696a;font-size:9px;letter-spacing:1px;cursor:pointer}
-section{padding:100px 8vw;position:relative}.hero{min-height:calc(100svh - 54px);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;overflow:hidden}
-.eyebrow,.mark{font-size:9px;letter-spacing:2.5px;color:#a9857e}.decor{position:absolute;color:#e6c8bf;opacity:.7;font-size:65px}.one{left:8%;top:22%}.two{right:8%;bottom:16%}
-.env-wrap{height:155px;display:grid;place-items:center;margin:28px 0 4px;perspective:700px}.env{width:170px;height:112px;position:relative;cursor:pointer;filter:drop-shadow(0 12px 15px #9b6f6b22)}.env-back{position:absolute;inset:0;background:#e8c9c2}.env-letter{position:absolute;left:14px;right:14px;bottom:8px;height:88px;background:#fffaf5;display:flex;flex-direction:column;align-items:center;justify-content:center;font:italic 19px "Cormorant Garamond";color:#9d7774;transition:.8s}.env-letter b{font:22px serif;color:#c8878a}.flap{position:absolute;inset:0;background:#f0d8d0;clip-path:polygon(0 0,100% 0,50% 62%);z-index:3;transform-origin:top;transition:.7s}.front{position:absolute;inset:0;background:#e9ccc4;clip-path:polygon(0 0,50% 56%,100% 0,100% 100%,0 100%);z-index:2}.seal{position:absolute;z-index:4;top:48px;left:calc(50% - 15px);width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:var(--rose);color:white;font:italic 17px "Cormorant Garamond";transition:.3s}.env.open .flap{transform:rotateX(180deg);z-index:0}.env.open .env-letter{transform:translateY(-58px)}.env.open .seal{opacity:0}
-h1{font:500 clamp(50px,8vw,90px)/.92 "Cormorant Garamond";margin:15px 0;color:#604b48}h1 em,h2 em{color:var(--rose);font-weight:400}.heart{color:#c98b8b}.copy{font-size:12px;line-height:2;color:#967f79}.text-btn{margin-top:15px;border:0;border-bottom:1px solid #c99591;background:none;padding:12px;color:#936b6b;font-size:9px;letter-spacing:2px;cursor:pointer}.scroll{position:absolute;bottom:25px;font-size:8px;letter-spacing:2px;color:#b49a91}
-.letter-section{background:#f3e8e1;text-align:center}.paper{max-width:720px;margin:42px auto 0;background:var(--paper);padding:60px 10%;box-shadow:0 20px 60px #7b514411}.script{font:italic 36px "Italianno",cursive;color:var(--rose)}h2{font:500 clamp(38px,5vw,60px)/.98 "Cormorant Garamond";margin:18px 0;color:#5e4946}.letter-copy{max-width:520px;margin:28px auto;text-align:left;font-size:13px;line-height:2.05;color:#806c67}.letter-copy p{margin:0 0 15px}.sign{text-align:right;display:block}
-.heading{text-align:center;margin:28px auto 48px}.heading p{font-size:12px;color:#9a817b}.gallery{max-width:960px;margin:auto;display:grid;grid-template-columns:repeat(3,1fr);gap:22px;align-items:center}.photo{background:#fffaf6;padding:10px 10px 18px;box-shadow:0 12px 30px #75514a15;transform:rotate(-1deg)}.photo:nth-child(2){transform:translateY(25px) rotate(1.5deg)}.photo img{width:100%;height:320px;object-fit:cover;display:block}.photo p{text-align:center;font:italic 22px "Cormorant Garamond";margin:12px 0 0;color:#8e706b}
-.apology{background:#ead8d0;text-align:center}.inner{max-width:650px;margin:30px auto}.quote{font:100px "Cormorant Garamond";color:#c18c87;line-height:.7}.inner p{font-size:13px;line-height:2.1;color:#7e625d;max-width:550px;margin:20px auto}
-.promises{text-align:center}.list{max-width:730px;margin:auto;text-align:left}.promise{display:grid;grid-template-columns:45px 1fr 25px;gap:12px;align-items:center;padding:20px 0;border-bottom:1px solid var(--line)}.promise>span{font:italic 20px "Cormorant Garamond";color:#c18b88}.promise h3{font:500 25px "Cormorant Garamond";margin:0;color:#664f4b}.promise p{font-size:11px;color:#9b827c;margin:5px 0}.promise b{color:#c28a88;font:22px serif}
-.personal{background:#f2e7e0;text-align:center}.personal-box{max-width:530px;margin:auto;padding:30px;border:1px solid #dfc6bd;background:#fbf6f1aa}.personal-box p{font:italic 22px/1.5 "Cormorant Garamond";color:#856b66}
-.finale{background:#f8eee8;text-align:center;min-height:85vh;display:grid;place-items:center}.final{max-width:650px;margin:auto}.final p{font-size:13px;line-height:2;color:#866f69;max-width:520px;margin:20px auto}.final .quiet{font-size:11px;color:#a58d86}.final h3{font:italic 36px "Cormorant Garamond";color:#805d5b}.final-heart{font-size:40px;color:#bd7d81;margin:28px}
-.reveal{opacity:0;transform:translateY(20px);transition:.8s}.reveal.visible{opacity:1;transform:none}
+:root{
+--bg:#fbf6f1;
+--paper:#fffaf6;
+--pink:#efd9d2;
+--rose:#b9787b;
+--ink:#594542;
+--muted:#927b75;
+--line:#e8d7d0;
+}
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+
+body{
+margin:0;
+background:var(--bg);
+color:var(--ink);
+font-family:"DM Sans",sans-serif;
+font-weight:300;
+overflow-x:hidden;
+}
+
+.top,footer{
+height:54px;
+padding:0 5vw;
+display:flex;
+justify-content:space-between;
+align-items:center;
+color:#9d817d;
+font-size:9px;
+letter-spacing:2px;
+}
+
+.top i,footer i{
+color:var(--rose);
+font-style:normal;
+}
+
+.music{
+position:fixed;
+right:18px;
+top:65px;
+z-index:5;
+border:1px solid var(--line);
+border-radius:25px;
+padding:10px 13px;
+background:#fffaf0e8;
+color:#91696a;
+font-size:9px;
+letter-spacing:1px;
+cursor:pointer;
+}
+
+section{
+padding:100px 8vw;
+position:relative;
+}
+
+.hero{
+min-height:calc(100svh - 54px);
+display:flex;
+flex-direction:column;
+align-items:center;
+justify-content:center;
+text-align:center;
+overflow:hidden;
+}
+
+.eyebrow,.mark{
+font-size:9px;
+letter-spacing:2.5px;
+color:#a9857e;
+}
+
+.decor{
+position:absolute;
+color:#e6c8bf;
+opacity:.7;
+font-size:65px;
+}
+
+.one{left:8%;top:22%}
+.two{right:8%;bottom:16%}
+
+.env-wrap{
+height:155px;
+display:grid;
+place-items:center;
+margin:28px 0 4px;
+perspective:700px;
+}
+
+.env{
+width:170px;
+height:112px;
+position:relative;
+cursor:pointer;
+filter:drop-shadow(0 12px 15px #9b6f6b22);
+}
+
+.env-back{
+position:absolute;
+inset:0;
+background:#e8c9c2;
+}
+
+.env-letter{
+position:absolute;
+left:14px;
+right:14px;
+bottom:8px;
+height:88px;
+background:#fffaf5;
+display:flex;
+flex-direction:column;
+align-items:center;
+justify-content:center;
+font:italic 19px "Cormorant Garamond";
+color:#9d7774;
+transition:.8s;
+}
+
+.env-letter b{
+font:22px serif;
+color:#c8878a;
+}
+
+.flap{
+position:absolute;
+inset:0;
+background:#f0d8d0;
+clip-path:polygon(0 0,100% 0,50% 62%);
+z-index:3;
+transform-origin:top;
+transition:.7s;
+}
+
+.front{
+position:absolute;
+inset:0;
+background:#e9ccc4;
+clip-path:polygon(0 0,50% 56%,100% 0,100% 100%,0 100%);
+z-index:2;
+}
+
+.seal{
+position:absolute;
+z-index:4;
+top:48px;
+left:calc(50% - 15px);
+width:30px;
+height:30px;
+border-radius:50%;
+display:grid;
+place-items:center;
+background:var(--rose);
+color:white;
+font:italic 17px "Cormorant Garamond";
+transition:.3s;
+}
+
+.env.open .flap{
+transform:rotateX(180deg);
+z-index:0;
+}
+
+.env.open .env-letter{
+transform:translateY(-58px);
+}
+
+.env.open .seal{opacity:0}
+
+h1{
+font:500 clamp(50px,8vw,90px)/.92 "Cormorant Garamond";
+margin:15px 0;
+color:#604b48;
+}
+
+h1 em,h2 em{
+color:var(--rose);
+font-weight:400;
+}
+
+.heart{color:#c98b8b}
+
+.copy{
+font-size:12px;
+line-height:2;
+color:#967f79;
+}
+
+.text-btn{
+margin-top:15px;
+border:0;
+border-bottom:1px solid #c99591;
+background:none;
+padding:12px;
+color:#936b6b;
+font-size:9px;
+letter-spacing:2px;
+cursor:pointer;
+}
+
+.scroll{
+position:absolute;
+bottom:25px;
+font-size:8px;
+letter-spacing:2px;
+color:#b49a91;
+}
+
+.letter-section{
+background:#f3e8e1;
+text-align:center;
+}
+
+.paper{
+max-width:720px;
+margin:42px auto 0;
+background:var(--paper);
+padding:60px 10%;
+box-shadow:0 20px 60px #7b514411;
+}
+
+.script{
+font:italic 36px "Italianno",cursive;
+color:var(--rose);
+}
+
+h2{
+font:500 clamp(38px,5vw,60px)/.98 "Cormorant Garamond";
+margin:18px 0;
+color:#5e4946;
+}
+
+.letter-copy{
+max-width:520px;
+margin:28px auto;
+text-align:left;
+font-size:13px;
+line-height:2.05;
+color:#806c67;
+}
+
+.letter-copy p{margin:0 0 15px}
+
+.sign{
+text-align:right;
+display:block;
+}
+
+.heading{
+text-align:center;
+margin:28px auto 48px;
+}
+
+.heading p{
+font-size:12px;
+color:#9a817b;
+}
+
+.gallery{
+max-width:960px;
+margin:auto;
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:22px;
+align-items:center;
+}
+
+.photo{
+background:#fffaf6;
+padding:10px 10px 18px;
+box-shadow:0 12px 30px #75514a15;
+transform:rotate(-1deg);
+}
+
+.photo:nth-child(2){
+transform:translateY(25px) rotate(1.5deg);
+}
+
+.photo img{
+width:100%;
+height:320px;
+object-fit:cover;
+display:block;
+}
+
+.photo p{
+text-align:center;
+font:italic 22px "Cormorant Garamond";
+margin:12px 0 0;
+color:#8e706b;
+}
+
+.apology{
+background:#ead8d0;
+text-align:center;
+}
+
+.inner{
+max-width:650px;
+margin:30px auto;
+}
+
+.quote{
+font:100px "Cormorant Garamond";
+color:#c18c87;
+line-height:.7;
+}
+
+.inner p{
+font-size:13px;
+line-height:2.1;
+color:#7e625d;
+max-width:550px;
+margin:20px auto;
+}
+
+.promises{text-align:center}
+
+.list{
+max-width:730px;
+margin:auto;
+text-align:left;
+}
+
+.promise{
+display:grid;
+grid-template-columns:45px 1fr 25px;
+gap:12px;
+align-items:center;
+padding:20px 0;
+border-bottom:1px solid var(--line);
+}
+
+.promise>span{
+font:italic 20px "Cormorant Garamond";
+color:#c18b88;
+}
+
+.promise h3{
+font:500 25px "Cormorant Garamond";
+margin:0;
+color:#664f4b;
+}
+
+.promise p{
+font-size:11px;
+color:#9b827c;
+margin:5px 0;
+}
+
+.promise b{
+color:#c28a88;
+font:22px serif;
+}
+
+.personal{
+background:#f2e7e0;
+text-align:center;
+}
+
+.personal-box{
+max-width:530px;
+margin:auto;
+padding:30px;
+border:1px solid #dfc6bd;
+background:#fbf6f1aa;
+}
+
+.personal-box p{
+font:italic 22px/1.5 "Cormorant Garamond";
+color:#856b66;
+}
+
+.finale{
+background:#f8eee8;
+text-align:center;
+min-height:85vh;
+display:grid;
+place-items:center;
+}
+
+.final{
+max-width:650px;
+margin:auto;
+}
+
+.final p{
+font-size:13px;
+line-height:2;
+color:#866f69;
+max-width:520px;
+margin:20px auto;
+}
+
+.final .quiet{
+font-size:11px;
+color:#a58d86;
+}
+
+.final h3{
+font:italic 36px "Cormorant Garamond";
+color:#805d5b;
+}
+
+.final-heart{
+font-size:40px;
+color:#bd7d81;
+margin:28px;
+}
+
+.reveal{
+opacity:0;
+transform:translateY(20px);
+transition:.8s;
+}
+
+.reveal.visible{
+opacity:1;
+transform:none;
+}
+
 footer{background:#f3e8e1}
-@media(max-width:650px){section{padding:80px 7vw}.top,footer{padding:0 6vw;font-size:8px}.music{top:60px;right:10px;padding:8px;font-size:8px}h1{font-size:57px}.one{left:2%;top:17%;font-size:43px}.two{right:2%;bottom:15%;font-size:40px}.paper{padding:50px 8%}.gallery{grid-template-columns:1fr 1fr;gap:12px}.photo{padding:8px}.photo:first-child{grid-row:span 2}.photo img{height:190px}.photo:first-child img{height:395px}.photo p{font-size:18px}.photo:nth-child(2){transform:rotate(1deg)}.promise{grid-template-columns:32px 1fr 18px;gap:8px}.promise h3{font-size:21px}}
+
+@media(max-width:650px){
+
+section{padding:80px 7vw}
+
+.top,footer{
+padding:0 6vw;
+font-size:8px;
+}
+
+.music{
+top:60px;
+right:10px;
+padding:8px;
+font-size:8px;
+}
+
+h1{font-size:57px}
+
+.one{
+left:2%;
+top:17%;
+font-size:43px;
+}
+
+.two{
+right:2%;
+bottom:15%;
+font-size:40px;
+}
+
+.paper{padding:50px 8%}
+
+.gallery{
+grid-template-columns:1fr 1fr;
+gap:12px;
+}
+
+.photo{padding:8px}
+
+.photo:first-child{
+grid-row:span 2;
+}
+
+.photo img{height:190px}
+
+.photo:first-child img{height:395px}
+
+.photo p{font-size:18px}
+
+.photo:nth-child(2){
+transform:rotate(1deg);
+}
+
+.promise{
+grid-template-columns:32px 1fr 18px;
+gap:8px;
+}
+
+.promise h3{font-size:21px}
+
+}
 </style>
 </head>
+
 <body>
-<header class="top"><span>MADE WITH LOVE</span><span>JUST FOR SHU <i>♡</i></span></header>
-<button class="music" id="musicBtn">♫ &nbsp; PLAY OUR SONG</button><audio id="song" loop><source src="assets/music/our-song.mp3" type="audio/mpeg"></audio>
+
+<header class="top">
+<span>MADE WITH LOVE</span>
+<span>JUST FOR SHU <i>♡</i></span>
+</header>
+
+<button class="music" id="musicBtn">
+♫ &nbsp; PLAY OUR SONG
+</button>
+
+<audio id="song" loop>
+<source src="assets/music/our-song.mp3" type="audio/mpeg">
+</audio>
+
 <main>
-<section class="hero" id="home"><div class="decor one">✿</div><div class="decor two">❀</div><p class="eyebrow reveal">A LITTLE CORNER OF THE INTERNET</p>
-<div class="env-wrap reveal"><div class="env" id="env"><div class="env-back"></div><div class="env-letter"><b>♡</b>for shu</div><div class="flap"></div><div class="front"></div><div class="seal">S</div></div></div>
-<h1 class="reveal">Hey, my favourite<br><em>person</em> <span class="heart">♡</span></h1><p class="copy reveal">I made a little something for you.<br>Take your time. Every word is meant for you.</p><button class="text-btn reveal" id="openBtn">OPEN MY HEART ↗</button><div class="scroll">SCROLL A LITTLE</div></section>
-<section class="letter-section" id="letter"><div class="mark reveal">01 — A LETTER FOR YOU</div><article class="paper reveal"><span class="script">Dear Shu,</span><h2>Some things are<br><em>better said from the heart.</em></h2>
+
+<!-- OPENING SECTION -->
+
+<section class="hero" id="home">
+
+<div class="decor one">✿</div>
+<div class="decor two">❀</div>
+
+<p class="eyebrow reveal">
+A LITTLE CORNER OF THE INTERNET
+</p>
+
+<div class="env-wrap reveal">
+<div class="env" id="env">
+
+<div class="env-back"></div>
+
+<div class="env-letter">
+<b>♡</b>
+for shu
+</div>
+
+<div class="flap"></div>
+<div class="front"></div>
+<div class="seal">S</div>
+
+</div>
+</div>
+
+<h1 class="reveal">
+Hey, my favourite<br>
+<em>person</em> <span class="heart">♡</span>
+</h1>
+
+<p class="copy reveal">
+I made a little something for you.<br>
+Take your time. Every word is meant for you.
+</p>
+
+<button class="text-btn reveal" id="openBtn">
+OPEN MY HEART ↗
+</button>
+
+<div class="scroll">SCROLL A LITTLE</div>
+
+</section>
+
+
+<!-- PERSONAL LETTER -->
+
+<section class="letter-section" id="letter">
+
+<div class="mark reveal">01 — A LETTER FOR YOU</div>
+
+<article class="paper reveal">
+
+<span class="script">Dear Shu,</span>
+
+<h2>
+Some things are<br>
+<em>better said from the heart.</em>
+</h2>
+
 <div class="letter-copy">
-<p>Shu, aaj main dil se apni har ek galti accept karna chahta hoon. Maine tumse bahut si aisi baatein kahi jo mujhe kabhi nahi kehni chahiye thi. Gusse mein, zid mein aur na jaane kin-kin baaton mein maine tumhara dil dukhaya.</p>
-<p>Kabhi tumhe chhodkar chala gaya, kabhi tumhe chhodne ki baat ki, jabki mujhe samajhna chahiye tha ki mere in lafzon ka tumhare dil par kitna gehra asar hota hoga. Aur sabse zyada mujhe apni is galti ka afsos hai ki maine apne beech kisi doosri ladki ko aane diya. Mujhe aisa kabhi nahi karna chahiye tha.</p>
-<p>Ismein na tumhari koi galti thi, na main kisi bahane ke peeche chhup sakta hoon. Galti meri thi, mere decisions galat the aur tumhe hurt karne ki responsibility bhi meri hai. Shayad maine kai baar tumhe woh insecurity, dard aur takleef di jo tumne kabhi deserve nahi ki.</p>
-<p>Tumhe baar-baar yeh feel karwana ki main tumhe chhod sakta hoon, meri bahut badi galti thi. Kaash main apni kahi hui buri baatein wapas le pata aur tumhe woh dard kabhi mehsoos hi na hone deta.</p>
-<p>Main tumse yeh expect nahi karta ki tum sab kuch ek pal mein bhool jaogi. Main bas chahta hoon ki tum jaan sako ki mujhe apni galtiyon ka ehsaas hai aur main unhe repeat na karne ke liye sach mein khud par kaam karna chahta hoon.</p>
-<p>Tum mere liye bahut special ho, Shu. Main tumhe woh respect, security, loyalty aur pyaar dena chahta hoon jiske tum haqdar ho. I am truly sorry. ❤️</p></div><span class="script sign">With love, Ayaan</span></article></section>
-<section id="memories"><div class="mark reveal">02 — OUR LITTLE WORLD</div><div class="heading reveal"><span class="script">A collection of us</span><h2>Little moments,<br><em>big feelings.</em></h2><p>Some memories deserve their own little frame.</p></div>
-<div class="gallery"><article class="photo reveal"><img src="assets/photos/memory-1.jpg" alt="A memory together"><p>One of my favourite moments</p></article><article class="photo reveal"><img src="assets/photos/memory-2.jpg" alt="A happy memory together"><p>A little happiness</p></article><article class="photo reveal"><img src="assets/photos/memory-3.jpg" alt="Another memory together"><p>Just us being us</p></article></div></section>
-<section class="apology"><div class="mark reveal">03 — WHAT I WISH I DID BETTER</div><div class="inner reveal"><div class="quote">“</div><h2>I'm not here to make<br><em>excuses.</em></h2><p>I'm here to acknowledge that I can do better. I want to be more patient when things get difficult, listen instead of getting defensive, communicate instead of assuming, and respect your space when you need it.</p><p>An apology only means something when the behaviour after it changes. I know that part is mine to prove, over time.</p><span class="script">I mean that.</span></div></section>
+
+<p>
+Shu, aaj main dil se apni har ek galti accept karna chahta hoon.
+Maine tumse bahut si aisi baatein kahi jo mujhe kabhi nahi kehni chahiye thi.
+Gusse mein, zid mein aur na jaane kin-kin baaton mein maine tumhara dil dukhaya.
+</p>
+
+<p>
+Kabhi tumhe chhodkar chala gaya, kabhi tumhe chhodne ki baat ki,
+jabki mujhe samajhna chahiye tha ki mere in lafzon ka tumhare dil par
+kitna gehra asar hota hoga. Aur sabse zyada mujhe apni is galti ka
+afsos hai ki maine apne beech kisi doosri ladki ko aane diya.
+Mujhe aisa kabhi nahi karna chahiye tha.
+</p>
+
+<p>
+Ismein na tumhari koi galti thi, na main kisi bahane ke peeche
+chhup sakta hoon. Galti meri thi, mere decisions galat the aur
+tumhe hurt karne ki responsibility bhi meri hai.
+Shayad maine kai baar tumhe woh insecurity, dard aur takleef di
+jo tumne kabhi deserve nahi ki.
+</p>
+
+<p>
+Tumhe baar-baar yeh feel karwana ki main tumhe chhod sakta hoon,
+meri bahut badi galti thi. Kaash main apni kahi hui buri baatein
+wapas le pata aur tumhe woh dard kabhi mehsoos hi na hone deta.
+</p>
+
+<p>
+Main tumse yeh expect nahi karta ki tum sab kuch ek pal mein
+bhool jaogi. Main bas chahta hoon ki tum jaan sako ki mujhe
+apni galtiyon ka ehsaas hai aur main unhe repeat na karne ke
+liye sach mein khud par kaam karna chahta hoon.
+</p>
+
+<p>
+Tum mere liye bahut special ho, Shu. Main tumhe woh respect,
+security, loyalty aur pyaar dena chahta hoon jiske tum haqdar ho.
+I am truly sorry. ❤️
+</p>
+
+</div>
+
+<span class="script sign">With love, Ayaan</span>
+
+</article>
+</section>
+
+
+<!-- PHOTO GALLERY -->
+
+<section id="memories">
+
+<div class="mark reveal">02 — OUR LITTLE WORLD</div>
+
+<div class="heading reveal">
+
+<span class="script">A collection of us</span>
+
+<h2>
+Little moments,<br>
+<em>big feelings.</em>
+</h2>
+
+<p>Some memories deserve their own little frame.</p>
+
+</div>
+
+<div class="gallery">
+
+<article class="photo reveal">
+<img src="assets/photos/memory-1.jpg" alt="A memory together">
+<p>One of my favourite moments</p>
+</article>
+
+<article class="photo reveal">
+<img src="assets/photos/memory-2.jpg" alt="A happy memory together">
+<p>A little happiness</p>
+</article>
+
+<article class="photo reveal">
+<img src="assets/photos/memory-3.jpg" alt="Another memory together">
+<p>Just us being us</p>
+</article>
+
+</div>
+</section>
+
+
+<!-- APOLOGY -->
+
+<section class="apology">
+
+<div class="mark reveal">
+03 — WHAT I WISH I DID BETTER
+</div>
+
+<div class="inner reveal">
+
+<div class="quote">“</div>
+
+<h2>
+I'm not here to make<br>
+<em>excuses.</em>
+</h2>
+
+<p>
+I'm here to acknowledge that I can do better.
+I want to be more patient when things get difficult,
+listen instead of getting defensive, communicate instead
+of assuming, and respect your space when you need it.
+</p>
+
+<p>
+An apology only means something when the behaviour
+after it changes. I know that part is mine to prove,
+over time.
+</p>
+
+<span class="script">I mean that.</span>
+
+</div>
+</section>
+
+
+<!-- PROMISES -->
+
+<section class="promises">
+
+<div class="mark reveal">04 — THE LITTLE THINGS</div>
+
+<div class="heading reveal">
+
+<span class="script">Not grand promises</span>
+
+<h2>
+Just the things<br>
+<em>that truly matter.</em>
+</h2>
+
+</div>
+
+<div class="list">
+
+<div class="promise reveal">
+<span>01</span>
+<div>
+<h3>I'll listen to understand.</h3>
+<p>Not just wait for my turn to speak.</p>
+</div>
+<b>♡</b>
+</div>
+
+<div class="promise reveal">
+<span>02</span>
+<div>
+<h3>I'll respect your space.</h3>
+<p>Love should feel safe, not demanding.</p>
+</div>
+<b>♡</b>
+</div>
+
+<div class="promise reveal">
+<span>03</span>
+<div>
+<h3>I'll communicate with care.</h3>
+<p>Especially when conversations get difficult.</p>
+</div>
+<b>♡</b>
+</div>
+
+<div class="promise reveal">
+<span>04</span>
+<div>
+<h3>I'll let actions speak.</h3>
+<p>Consistency matters more than a perfect speech.</p>
+</div>
+<b>♡</b>
+</div>
+
+</div>
+</section>
+
+
+<!-- PERSONAL DETAILS -->
+
+<section class="personal">
+
+<div class="mark reveal">
+05 — THE LITTLE THINGS I NOTICE
+</div>
+
+<div class="heading reveal">
+
+<span class="script">Because it's you</span>
+
+<h2>
+It's the little things<br>
+<em>that make you, you.</em>
+</h2>
+
+</div>
+
+<div class="personal-box reveal">
+
+<span class="script">A little space for your details</span>
+
+<p>
+Add her favourite things, little habits, inside jokes,
+and the tiny details that only you would remember.
+</p>
+
+</div>
+</section>
+
+
+<!-- FINAL SECTION -->
+
+<section class="finale" id="question">
+
+<div class="final reveal">
+
+<div class="mark">06 — ONE QUESTION</div>
+
+<span class="script">From my heart to yours</span>
+
+<h2>
+If there's still a little<br>
+room for <em>us...</em>
+</h2>
+
+<p>
+I'd like to try again, slowly and sincerely.
+Not pretend that nothing happened, but understand
+each other better and build something healthier,
+one day at a time.
+</p>
+
+<p class="quiet">
+You don't have to answer right now.
+Take all the time you need.
+Whatever you feel, I'll respect it.
+</p>
+
+<div class="final-heart">♡</div>
+
+<h3>Can we start again?</h3>
+
+<span class="script">With love, Ayaan</span>
+
+</div>
+</section>
+
+</main>
+
+<footer>
+<span>MADE FOR SHU</span>
+<span>WITH A LITTLE LOVE <i>♡</i></span>
+</footer>
+
+
+<script>
+
+// ENVELOPE ANIMATION
+
+const env = document.getElementById("env");
+
+function openLetter(){
+
+env.classList.add("open");
+
+setTimeout(()=>{
+document.getElementById("letter")
+.scrollIntoView({behavior:"smooth"});
+},450);
+
+}
+
+env.addEventListener("click",openLetter);
+
+document.getElementById("openBtn")
+.addEventListener("click",openLetter);
+
+
+// SCROLL ANIMATIONS
+
+const obs = new IntersectionObserver(es=>{
+
+es.forEach(e=>{
+
+if(e.isIntersecting){
+
+e.target.classList.add("visible");
+
+obs.unobserve(e.target);
+
+}
+
+});
+
+},{threshold:.12});
+
+document.querySelectorAll(".reveal")
+.forEach(el=>obs.observe(el));
+
+
+// BACKGROUND MUSIC
+
+const audio = document.getElementById("song");
+const btn = document.getElementById("musicBtn");
+
+btn.addEventListener("click",async()=>{
+
+if(audio.paused){
+
+try{
+
+await audio.play();
+
+btn.textContent="♫ PAUSE OUR SONG";
+
+}catch(e){
+
+btn.textContent="ADD YOUR SONG";
+
+}
+
+}else{
+
+audio.pause();
+
+btn.textContent="♫ PLAY OUR SONG";
+
+}
+
+});
+
+</script>
+
+</body>
+</html>
+ans something when the behaviour after it changes. I know that part is mine to prove, over time.</p><span class="script">I mean that.</span></div></section>
 <section class="promises"><div class="mark reveal">04 — THE LITTLE THINGS</div><div class="heading reveal"><span class="script">Not grand promises</span><h2>Just the things<br><em>that truly matter.</em></h2></div><div class="list">
 <div class="promise reveal"><span>01</span><div><h3>I'll listen to understand.</h3><p>Not just wait for my turn to speak.</p></div><b>♡</b></div>
 <div class="promise reveal"><span>02</span><div><h3>I'll respect your space.</h3><p>Love should feel safe, not demanding.</p></div><b>♡</b></div>

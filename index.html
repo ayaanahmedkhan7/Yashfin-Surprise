@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fbf5f0">
+  <meta name="description" content="A little something made with love, just for Shu.">
+  <title>A Little Something for Shu</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600&family=Italianno&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="grain"></div>
+  <div class="topline"><span>MADE WITH LOVE</span><span>JUST FOR SHU <i>♡</i></span></div>
+
+  <button class="music-toggle" id="musicToggle" aria-label="Toggle background music">
+    <span class="music-icon">♫</span><span id="musicLabel">PLAY OUR SONG</span>
+  </button>
+  <audio id="backgroundMusic" loop>
+    <source src="assets/music/our-song.mp3" type="audio/mpeg">
+  </audio>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-flower flower-one">✿</div>
+      <div class="hero-flower flower-two">❀</div>
+      <p class="eyebrow reveal">A LITTLE CORNER OF THE INTERNET</p>
+      <div class="envelope-wrap reveal">
+        <div class="envelope" id="envelope">
+          <div class="envelope-back"></div>
+          <div class="letter">
+            <span class="letter-heart">♡</span>
+            <span>for shu</span>
+          </div>
+          <div class="envelope-flap"></div>
+          <div class="envelope-front"></div>
+          <div class="wax-seal">S</div>
+        </div>
+      </div>
+      <h1 class="hero-title reveal">Hey, my favourite<br><em>person</em> <span class="heart">♡</span></h1>
+      <p class="hero-copy reveal">I made a little something for you.<br>Take your time. Every word is meant for you.</p>
+      <button class="text-button reveal" id="openLetter">OPEN MY HEART <span>↗</span></button>
+      <div class="scroll-cue"><span></span>SCROLL A LITTLE</div>
+    </section>
+
+    <section class="letter-section section" id="letter">
+      <div class="section-mark reveal">01 — A LETTER FOR YOU</div>
+      <div class="letter-paper reveal">
+        <span class="script">Dear Shu,</span>
+        <h2>Some things are<br><em>better said from the heart.</em></h2>
+        <div class="letter-body">
+          <p>There are things I wish I had said more gently, moments I wish I had handled better, and feelings I never want you to have to guess.</p>
+          <p>I don't expect a few paragraphs on a screen to fix everything. I just wanted to make a space where I could be honest with you, without interrupting, arguing, or trying to win a point.</p>
+          <p>You matter to me. Your feelings matter. And I'm sorry for the times my words or actions made you feel otherwise.</p>
+          <p>I want to understand, to listen properly, and to show change through the little things I do, not just the things I promise.</p>
+        </div>
+        <span class="script signoff">With love, always ♡</span>
+      </div>
+      <div class="tiny-flower">✿</div>
+    </section>
+
+    <section class="memories section" id="memories">
+      <div class="section-mark reveal">02 — OUR LITTLE WORLD</div>
+      <div class="center-heading reveal">
+        <span class="script">A collection of us</span>
+        <h2>Little moments,<br><em>big feelings.</em></h2>
+        <p>Some memories deserve their own little frame.</p>
+      </div>
+      <div class="photo-grid">
+        <div class="photo-card tall reveal"><div class="photo-placeholder"><span>♡</span><small>YOUR PHOTO HERE</small></div><p>One of my favourite moments</p></div>
+        <div class="photo-card offset reveal"><div class="photo-placeholder"><span>✿</span><small>YOUR PHOTO HERE</small></div><p>A day worth remembering</p></div>
+        <div class="photo-card reveal"><div class="photo-placeholder"><span>♡</span><small>YOUR PHOTO HERE</small></div><p>Just us being us</p></div>
+      </div>
+      <p class="small-note">These are placeholders for your photos. Replace them whenever you're ready.</p>
+    </section>
+
+    <section class="apology section" id="better">
+      <div class="section-mark reveal">03 — WHAT I WISH I DID BETTER</div>
+      <div class="apology-inner reveal">
+        <span class="big-quote">“</span>
+        <h2>I'm not here to make<br><em>excuses.</em></h2>
+        <p>I'm here to acknowledge that I can do better. I want to be more patient when things get difficult, listen instead of getting defensive, communicate instead of assuming, and respect your space when you need it.</p>
+        <p>An apology only means something when the behaviour after it changes. I know that part is mine to prove, over time.</p>
+        <span class="script">I mean that.</span>
+      </div>
+    </section>
+
+    <section class="promises section" id="promises">
+      <div class="section-mark reveal">04 — THE LITTLE THINGS</div>
+      <div class="center-heading reveal">
+        <span class="script">Not grand promises</span>
+        <h2>Just the things<br><em>that truly matter.</em></h2>
+      </div>
+      <div class="promise-list">
+        <div class="promise reveal"><span>01</span><div><h3>I'll listen to understand.</h3><p>Not just wait for my turn to speak.</p></div><b>♡</b></div>
+        <div class="promise reveal"><span>02</span><div><h3>I'll respect your space.</h3><p>Love should feel safe, not demanding.</p></div><b>♡</b></div>
+        <div class="promise reveal"><span>03</span><div><h3>I'll communicate with care.</h3><p>Especially when conversations get difficult.</p></div><b>♡</b></div>
+        <div class="promise reveal"><span>04</span><div><h3>I'll let actions speak.</h3><p>Consistency matters more than a perfect speech.</p></div><b>♡</b></div>
+      </div>
+    </section>
+
+    <section class="details section" id="you">
+      <div class="section-mark reveal">05 — THE LITTLE THINGS I NOTICE</div>
+      <div class="center-heading reveal">
+        <span class="script">Because it's you</span>
+        <h2>It's the little things<br><em>that make you, you.</em></h2>
+        <p>This section is waiting for your personal details.</p>
+      </div>
+      <div class="detail-note reveal">
+        <span>✿</span>
+        <p>Add her favourite things, little habits, inside jokes, and the tiny details that only you would remember.</p>
+      </div>
+    </section>
+
+    <section class="finale section" id="question">
+      <div class="finale-flower">❀</div>
+      <div class="section-mark reveal">06 — ONE QUESTION</div>
+      <div class="finale-content reveal">
+        <span class="script">From my heart to yours</span>
+        <h2>If there's still a little<br>room for <em>us...</em></h2>
+        <p>I'd like to try again, slowly and sincerely. Not pretend that nothing happened, but understand each other better and build something healthier, one day at a time.</p>
+        <p class="no-pressure">You don't have to answer right now. Take all the time you need. Whatever you feel, I'll respect it.</p>
+        <div class="final-heart">♡</div>
+        <h3>Can we start again?</h3>
+        <p class="script final-sign">With love, Ayaan</p>
+      </div>
+    </section>
+  </main>
+
+  <footer><span>MADE FOR SHU</span><span>WITH A LITTLE LOVE <i>♡</i></span></footer>
+  <script src="script.js"></script>
+</body>
+</html>
